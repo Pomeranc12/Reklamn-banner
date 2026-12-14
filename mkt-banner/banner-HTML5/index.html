@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Sound Banner 300x250</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Celý banner funguje jako odkaz s UTM parametry -->
+    <a href="https://example.com/aura-pulse?utm_source=techmag&amp;utm_medium=display&amp;utm_campaign=aura_pulse_launch&amp;utm_content=html5_300x250"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="banner-link">
+
+        <div class="banner">
+            <!-- 1. Logo & Brand -->
+            <div class="brand">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                    <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-name">AURA SOUND</span>
+                    <span class="brand-tagline">AURA Pulse</span>
+                </div>
+            </div>
+
+            <!-- 2. Vizuál: Sluchátka a pulzující ANC vlny -->
+            <div class="visual-container">
+                <div class="wave wave-1"></div>
+                <div class="wave wave-2"></div>
+                <div class="wave wave-3"></div>
+
+                <svg class="headphones-svg" viewBox="0 0 100 100" fill="none">
+                    <defs>
+                        <linearGradient id="headphoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#22D3EE" />
+                            <stop offset="100%" stop-color="#0284C7" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M15 52 C15 15, 85 15, 85 52" stroke="url(#headphoneGrad)" stroke-width="7" stroke-linecap="round"/>
+                    <path d="M22 45 C22 25, 78 25, 78 45" stroke="#1E293B" stroke-width="2"/>
+                    <rect x="10" y="46" width="16" height="28" rx="8" fill="#1E293B" stroke="url(#headphoneGrad)" stroke-width="3"/>
+                    <rect x="13" y="52" width="10" height="16" rx="4" fill="#22D3EE" opacity="0.8"/>
+                    <rect x="74" y="46" width="16" height="28" rx="8" fill="#1E293B" stroke="url(#headphoneGrad)" stroke-width="3"/>
+                    <rect x="77" y="52" width="10" height="16" rx="4" fill="#22D3EE" opacity="0.8"/>
+                    <rect x="15" y="42" width="6" height="6" rx="1" fill="url(#headphoneGrad)"/>
+                    <rect x="79" y="42" width="6" height="6" rx="1" fill="url(#headphoneGrad)"/>
+                </svg>
+            </div>
+
+            <!-- 3. Hlavní sdělení -->
+            <div class="copy">
+                <h1 class="headline-1">Vypni okolní svět.</h1>
+                <h2 class="headline-2">Zapni hudbu.</h2>
+                <p class="sub-text">Bezdrátová sluchátka s ANC</p>
+            </div>
+
+            <!-- 4. CTA Tlačítko -->
+            <div class="cta-button">
+                Zjistit více <span>›</span>
+            </div>
+        </div>
+
+    </a>
+
+</body>
+</html>

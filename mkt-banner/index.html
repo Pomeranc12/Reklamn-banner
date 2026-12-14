@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMag – Magazín o technologiích a zvuku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">Tech<span>Mag</span></div>
+            <nav class="nav">
+                <a href="#">Novinky</a>
+                <a href="#">Recenze</a>
+                <a href="#">Audio</a>
+                <a href="#">Tipy</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- VARIANTA A: Statický banner 728x90 (Leaderboard) -->
+    <section class="promo-top-wrapper" aria-label="Reklama">
+        <span class="promo-tag">Reklama</span>
+        <div class="promo-top-slot">
+            <a href="https://example.com/aura-pulse?utm_source=techmag&amp;utm_medium=display&amp;utm_campaign=aura_pulse_launch&amp;utm_content=static_728x90"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="images/aura-top.jpeg"
+                     alt="AURA Pulse – bezdrátová sluchátka s ANC. Zjistit více."
+                     width="728"
+                     height="90">
+            </a>
+        </div>
+    </section>
+
+    <!-- Hlavní obsah + pravý sloupec -->
+    <main class="container layout">
+        <article class="article">
+            <span class="category">AUDIO &amp; TECHNOLOGIE</span>
+            <h1>Jak funguje aktivní potlačení hluku (ANC) u moderních sluchátek?</h1>
+            <p class="meta">Redakce TechMag • 14. prosince 2026 • 3 min čtení</p>
+
+            <p class="lead">
+                Cestování vlakem, tramvají nebo práce v rušné kanceláři dokáže rychle unavit.
+                Technologie aktivního potlačení okolního hluku (ANC) dnes patří mezi nejžádanější funkce
+                u bezdrátových sluchátek – a princip, na kterém funguje, je překvapivě chytrý.
+            </p>
+
+            <h2>Mikrofony, které poslouchají místo vás</h2>
+            <p>
+                Sluchátka s ANC mají na vnější straně mušlí malé mikrofony, které neustále snímají
+                zvuky z okolí, například hučení motoru nebo klimatizace. Elektronika uvnitř sluchátek
+                tento signál během zlomku milisekundy vyhodnotí a vytvoří přesně opačnou zvukovou vlnu.
+            </p>
+
+            <h2>Proč nezmizí úplně všechno?</h2>
+            <p>
+                Nejlépe si ANC poradí s pravidelnými a hlubokými zvuky (letadlo, metro, ventilátor).
+                Náhlé vysoké zvuky, jako je lidský hlas nebo zvonění telefonu, tlumí o něco méně –
+                tam stále hraje důležitou roli i dobré mechanické utěsnění náušníků.
+            </p>
+
+            <h2>Na co se zaměřit při výběru</h2>
+            <p>
+                Kromě samotné kvality odhlučnění se vyplatí sledovat výdrž baterie se zapnutým ANC,
+                pohodlí při delším nošení a možnost rychle přepnout do transparentního režimu,
+                když potřebujete slyšet hlášení na zastávce.
+            </p>
+        </article>
+
+        <!-- Postranní panel s HTML5 bannerem -->
+        <aside class="sidebar">
+            <div class="sidebar-box promo-side-wrapper" aria-label="Reklama">
+                <span class="promo-tag">Reklama</span>
+                <!-- VARIANTA B: Animovaný HTML5 banner 300x250 (Rectangle) -->
+                <iframe src="banner-HTML5/index.html"
+                        width="300"
+                        height="250"
+                        title="Reklamní banner AURA Pulse"
+                        style="border: 0;"
+                        scrolling="no">
+                </iframe>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>Nejčtenější články</h3>
+                <ul class="popular-list">
+                    <li><a href="#">5 tipů, jak prodloužit životnost baterie u sluchátek</a></li>
+                    <li><a href="#">Bluetooth kodeky jednoduše: SBC, AAC i LDAC</a></li>
+                    <li><a href="#">Jak nastavit ergonomii u počítače při studiu</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 TechMag – ukázková webová stránka pro školní projekt MKT 1.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

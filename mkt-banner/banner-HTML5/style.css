@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+    background: #0F172A;
+}
+
+/* Odkaz přes celý banner */
+.banner-link {
+    text-decoration: none;
+    display: block;
+    width: 300px;
+    height: 250px;
+    cursor: pointer;
+    color: #F8FAFC;
+}
+
+/* Hlavní kontejner s přesným rozměrem 300x250 */
+.banner {
+    position: relative;
+    width: 300px;
+    height: 250px;
+    background: radial-gradient(circle at 50% 30%, #1E293B 0%, #0F172A 100%);
+    border: 1px solid #1E293B;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px 14px 16px;
+    user-select: none;
+}
+
+/* 1. Brand / Logo */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    animation: fadeInDown 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.brand-icon {
+    width: 20px;
+    height: 20px;
+    color: #22D3EE;
+    filter: drop-shadow(0 0 4px rgba(34, 211, 238, 0.4));
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #F8FAFC;
+    line-height: 1.1;
+}
+
+.brand-tagline {
+    font-size: 9px;
+    font-weight: 600;
+    color: #22D3EE;
+    letter-spacing: 0.5px;
+}
+
+/* 2. Vizuál a pulzující vlny */
+.visual-container {
+    position: relative;
+    width: 110px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -2px;
+}
+
+.headphones-svg {
+    width: 76px;
+    height: 76px;
+    z-index: 2;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+    animation: bounceHeadphones 4s ease-in-out infinite;
+}
+
+.wave {
+    position: absolute;
+    border: 2px solid rgba(34, 211, 238, 0.4);
+    border-radius: 50%;
+    z-index: 1;
+    opacity: 0;
+}
+
+.wave-1 {
+    width: 85px;
+    height: 85px;
+    animation: pulseWave 2.2s infinite linear;
+}
+
+.wave-2 {
+    width: 85px;
+    height: 85px;
+    animation: pulseWave 2.2s infinite linear 0.7s;
+}
+
+.wave-3 {
+    width: 85px;
+    height: 85px;
+    animation: pulseWave 2.2s infinite linear 1.4s;
+}
+
+/* 3. Texty a sdělení */
+.copy {
+    text-align: center;
+    width: 100%;
+}
+
+.headline-1 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #F8FAFC;
+    margin-bottom: 2px;
+    opacity: 0;
+    animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
+}
+
+.headline-2 {
+    font-size: 19px;
+    font-weight: 800;
+    color: #22D3EE;
+    margin-bottom: 4px;
+    text-shadow: 0 0 10px rgba(34, 211, 238, 0.3);
+    opacity: 0;
+    animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 1s both;
+}
+
+.sub-text {
+    font-size: 11px;
+    color: #94A3B8;
+    font-weight: 400;
+    opacity: 0;
+    animation: fadeIn 0.8s ease 1.5s both;
+}
+
+/* 4. CTA Tlačítko */
+.cta-button {
+    background: #22D3EE;
+    color: #0F172A;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 20px;
+    border-radius: 9999px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(34, 211, 238, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    opacity: 0;
+    animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 1.8s both, pulseBtn 2.5s infinite ease-in-out 3s;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.banner:hover .cta-button {
+    background: #67E8F9;
+    transform: scale(1.04);
+}
+
+.cta-button span {
+    font-size: 14px;
+    line-height: 1;
+}
+
+/* ANIMACE (Keyframes) */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes bounceHeadphones {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+
+@keyframes pulseWave {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+        border-color: rgba(34, 211, 238, 0.6);
+    }
+    50% {
+        opacity: 0.45;
+    }
+    100% {
+        transform: scale(1.4);
+        opacity: 0;
+        border-color: rgba(34, 211, 238, 0);
+    }
+}
+
+@keyframes pulseBtn {
+    0%, 100% {
+        box-shadow: 0 4px 12px rgba(34, 211, 238, 0.3);
+    }
+    50% {
+        box-shadow: 0 4px 18px rgba(34, 211, 238, 0.6);
+    }
+}
